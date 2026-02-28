@@ -1,0 +1,31 @@
+# ==========================================
+# Configuración .gitignore para PowerShell
+# ==========================================
+
+# Archivos de registro y transcripciones
+*.log
+*.txt
+*.csv
+*Transcript*.txt
+
+# Archivos temporales y de exportación de PowerShell
+*.clixml
+*.xml
+*.tmp
+*.bak
+*.swp
+
+# Configuraciones de editores de código (ej. Visual Studio Code)
+.vscode/
+*.code-workspace
+.idea/
+
+# Archivos generados por el sistema operativo (Windows/macOS)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Archivos de pruebas (Pester)
+TestResults.xml
